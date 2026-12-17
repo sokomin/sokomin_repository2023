@@ -1,0 +1,81 @@
+Red Stone\Data/capa.dat
+Red Stone\Data/characterResInfo.dat
+Red Stone\Data/DecorateSkin.dat
+Red Stone\Data/effect_data.dat
+Red Stone\Data/fieldInfo.dat
+Red Stone\Data/Integrated_Guide.dat
+Red Stone\Data/rb.dat
+Red Stone\Data/skill.dat
+Red Stone\Data/skillSign.dat
+Red Stone\Data/subjugation_elite.dat
+Red Stone\Data/subjugation_phaseConqueror.dat
+Red Stone\Data/textData.dat
+Red Stone\Data/textData2.dat
+Red Stone\Data/textPool.dat
+Red Stone\Data\Bgm/52-Palace-Mirror.ogg
+Red Stone\Data\Bgm/53-Larica_1p_2p.ogg
+Red Stone\Data\Bgm/54-Larica_3p.ogg
+Red Stone\Data\cosbody/15_CH_Collabo03.plt
+Red Stone\Data\Effects/Lalika_Clone_0.sad
+Red Stone\Data\Effects/Lalika_Clone_135.sad
+Red Stone\Data\Effects/Lalika_Clone_180.sad
+Red Stone\Data\Effects/Lalika_Clone_225.sad
+Red Stone\Data\Effects/Lalika_Clone_270.sad
+Red Stone\Data\Effects/Lalika_Clone_315.sad
+Red Stone\Data\Effects/Lalika_Clone_45.sad
+Red Stone\Data\Effects/Lalika_Clone_90.sad
+Red Stone\Data\Effects/Lalika_Debuff_0.sad
+Red Stone\Data\Effects/Lalika_Debuff_1.sad
+Red Stone\Data\Effects/Lalika_Debuff_2.sad
+Red Stone\Data\Effects/Lalika_Debuff_3.sad
+Red Stone\Data\Effects/MS_Lalika_act2.sad
+Red Stone\Data\Effects/MS_Lalika_act3_loop.sad
+Red Stone\Data\Effects/MS_Lalika_act4_laserbeam.sad
+Red Stone\Data\Effects/MS_Lalika_act5_01.sad
+Red Stone\Data\Effects/MS_Lalika_act5_02.sad
+Red Stone\Data\Effects/MS_Lalika_act5_03.sad
+Red Stone\Data\Effects/MS_Lalika_tmp.sad
+Red Stone\Data\event/Lalika.cinema
+Red Stone\Data\event/Lalika2.cinema
+Red Stone\Data\event/MS_Lalika.sad
+Red Stone\Data\event/MS_Lalika_event.plt
+Red Stone\Data\event/MS_Lalika_event.sad
+Red Stone\Data\event/MS_Lalika_event2.plt
+Red Stone\Data\event/MS_Lalika_event2.sad
+Red Stone\Data\event/MS_Lalika_event2_01.sad
+Red Stone\Data\event/MS_Lalika_event3.plt
+Red Stone\Data\event/MS_Lalika_event3.sad
+Red Stone\Data\Interface\game/Integrated_Guide.sd
+Red Stone\Data\Interface\game/interface2.sd
+Red Stone\Data\Interface\game/name_bar_Seasonpass22.sd
+Red Stone\Data\language/japanese.llt
+Red Stone\Data\Misc/iconItem.smi
+Red Stone\Data\Misc/loadingCustom.smi
+Red Stone\Data\monsters/MS_Lalika.plt
+Red Stone\Data\monsters/MS_Lalika.sad
+Red Stone\Data\monsters/MS_Lalika_01.sad
+Red Stone\Data\monsters/MS_Lalika_Clone.plt
+Red Stone\Data\monsters/MS_Lalika_Clone.sad
+Red Stone\Data\monsters/MS_Lalika_Clone_01.sad
+Red Stone\Data\monsters/MS_Lalika_Mirror.plt
+Red Stone\Data\monsters/MS_Lalika_Mirror.sad
+Red Stone\Data\Scenario/Red Stone.rpd
+Red Stone\Data\Scenario\Red Stone/item.dat
+Red Stone\Data\Scenario\Red Stone/job.dat
+Red Stone\Data\Scenario\Red Stone/quest.dat
+Red Stone\Data\Scenario\Red Stone\Map/[000]T01.rmd
+Red Stone\Data\Scenario\Red Stone\Map/[000]T01.rmd.terrain
+Red Stone\Data\Scenario\Red Stone\Map/[036]T06.rmd
+Red Stone\Data\Scenario\Red Stone\Map/[036]T06.rmd.terrain
+Red Stone\Data\Scenario\Red Stone\Map/[127]G31.rmd
+Red Stone\Data\Scenario\Red Stone\Map/[127]G31.rmd.terrain
+Red Stone\Data\Scenario\Red Stone\Map/[743]R02.rmd
+Red Stone\Data\Scenario\Red Stone\Map/[743]R02.rmd.terrain
+Red Stone\Data\Scenario\Red Stone\Map/[786]KE7.rmd
+Red Stone\Data\Scenario\Red Stone\Map/[786]KE7.rmd.terrain
+Red Stone\Data\Scenario\Red Stone\Map\expansion/[ArenaBoss4]000.rmd
+Red Stone\Data\Scenario\Red Stone\Map\expansion/[ArenaBoss4]000.rmd.terrain
+Red Stone\Data\Scenario\Red Stone\Map\expansion/[Larica]000.rmd
+Red Stone\Data\Scenario\Red Stone\Map\expansion/[Larica]000.rmd.terrain
+Red Stone\Data\UI/AssaultChallenge.dat
+Red Stone\Data\UI/Subjugation_Renewal_Reward.dat
